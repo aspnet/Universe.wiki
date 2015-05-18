@@ -8,7 +8,7 @@ A new target is added in the makefile.shade named `pin-version` that can be run 
 `NOTE: To make the necessary updates, it is highly important to get the old and new release monikers for ASP.NET, CORE CLR and Roslyn packages. These have to either set directly in the makefile or as Environmental variables.`
 
 ### Environment variables
-* NEW_BUILD_BRANCH : The new branch to push the changes to. Each repo is cloned via github and this branch is checked out and used. If not defined defaults then updated fails
+* BUILD_BRANCH : The branch to push the changes to. Each repo is cloned via github and this branch is checked out and used. If not defined defaults then updated fails
 * OLD_RELEASE : the release moniker in the project.json of current branch. For example if working on the master branch, this value can be 'beta4'. If kept empty then it is considered that the versions are in the form "-*". It is important that this is correct since the expression uses this value to search and replace.
 * NEW_RELEASE : the release moniker for the new release. For example if the working on release 'beta4', then the packages will be in the form '-beta4-*'. If the current branch is a stable branch then the wildcard is removed
 * CORECLR_RELEASE_BUILD : The release build number of CoreCLR packages. All CLR packages have the same build version.
