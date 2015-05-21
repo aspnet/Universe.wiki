@@ -11,7 +11,8 @@ A new target is added in the makefile.shade named `pin-version` that can be run 
 * BUILD_BRANCH : The branch to push the changes to. Each repo is cloned via github and this branch is checked out and used. If not defined defaults then updated fails
 * OLD_RELEASE : the release moniker in the project.json of current branch. For example if working on the master branch, this value can be 'beta4'. If kept empty then it is considered that the versions are in the form "-*". It is important that this is correct since the expression uses this value to search and replace.
 * NEW_RELEASE : the release moniker for the new release. For example if the working on release 'beta4', then the packages will be in the form '-beta4-*'. If the current branch is a stable branch then the wildcard is removed
-* CORECLR_RELEASE_BUILD : The release build number of CoreCLR packages. All CLR packages have the same build version.
+* CORECLR_RELEASE_BUILD_OLD : The build number of CoreCLR packages that are in the current project.json for the branch. All CLR packages have the same build version.
+* CORECLR_RELEASE_BUILD_NEW : The build number of CoreCLR packages for the current release. All CLR packages have the same build version.
 * OLD_CORECLR_RELEASE : Old release moniker of CLR packages that are in the project.json before running the process
 * NEW_CORECLR_RELEASE : New target Core CLR release moniker
 * OLD_ROSLYN_RELEASE : Old release moniker of Roslyn packages that are in the project.json before running the process
