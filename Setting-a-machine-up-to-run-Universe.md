@@ -15,3 +15,5 @@ The following are the steps needed to set up a machine to successfully run a Com
 7. Run `./build.cmd /p:ComileOnly=true`
 
 If you find that this list of steps is not enough to get a CompileOnly build of Universe to work for you please file an issue against Universe.
+
+Note that building Universe can be resource intensive (has been known to take 99% of CPU time on weaker machines), so you may want to run it on a VM or other machine to keep it from stopping work on your main development machine.
