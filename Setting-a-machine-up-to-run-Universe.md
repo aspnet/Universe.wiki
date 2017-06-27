@@ -12,7 +12,7 @@ The following are the steps needed to set up a machine to successfully run a Com
                    Uncheck all except .NET Framework 4- 4.6 development tools	
 5. Install npm1. `choco install nodejs.install`
 6. Clone Universe: git clone git@github.com:aspnet/Universe.git
-7. Run `./build.cmd /p:ComileOnly=true`
+7. Run `./build.cmd /p:CompileOnly=true`
 
 If you find that this list of steps is not enough to get a CompileOnly build of Universe to work for you please file an issue against Universe.
 
